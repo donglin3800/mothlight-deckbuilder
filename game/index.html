@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOTHLIGHT — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<header id="topbar">
+  <div class="brand"><span class="brand-moth">✦</span> MOTHLIGHT</div>
+  <div id="run-stats"></div>
+  <nav id="top-actions">
+    <button id="btn-deck" type="button">Deck <kbd>D</kbd></button>
+    <button id="btn-map" type="button">Map <kbd>M</kbd></button>
+    <button id="btn-help" type="button">How to play</button>
+    <button id="btn-new" type="button">New run</button>
+  </nav>
+</header>
+<main id="stage"></main>
+<div id="overlay" hidden></div>
+<div id="toast" role="status"></div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
